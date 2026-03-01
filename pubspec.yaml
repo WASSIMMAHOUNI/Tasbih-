@@ -1,0 +1,57 @@
+name: tasbih_tracker
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  video_player: ^2.5.1   
+  shared_preferences: ^2.2.2
+  flutter_vibrate: ^1.3.0
+  audioplayers: ^6.0.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  intl: ^0.18.1
+  flutter_native_splash: ^2.4.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  hive_generator: ^2.0.0    
+  build_runner: ^2.4.6
+  flutter_launcher_icons: ^0.13.1
+  flutter_lints: ^5.0.0 # Fixed: Indented properly under dev_dependencies
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/tree_background.mp4
+    - assets/sounds/Pop_New_1.wav
+    - assets/images/splashscreen.jpg
+
+flutter_native_splash:
+  color: "#0B2522"
+  background_image: "assets/images/splashscreen.jpg"
+
+  android_12:
+    color: "#0B2522" # Set this to your dark green
+    image: "assets/images/app_icon_transparentV1.png" # Use the PNG version here
+    icon_background_color: "#0B2522"
+
+  android: true
+  ios: true
+  fullscreen: true
+  
+  
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_icon_transparentV1.png" # Use the PNG version here
+  adaptive_icon_background: "#0D3B2E"
+  adaptive_icon_foreground: "assets/images/app_icon_transparentV1.png" # Use the PNG version here
